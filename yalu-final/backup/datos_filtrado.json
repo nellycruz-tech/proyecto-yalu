@@ -1,0 +1,1600 @@
+[
+    {
+        "model":  "auth.user",
+        "pk":  1,
+        "fields":  {
+                       "password":  "pbkdf2_sha256$870000$8ONh7e9h00s7oiYpXExjxZ$b10RoicLFMjxHpUR3X5tOonSdFepQPvtydnO1RVlYT4=",
+                       "last_login":  "2026-04-29T01:41:30.453Z",
+                       "is_superuser":  true,
+                       "username":  "gian",
+                       "first_name":  "",
+                       "last_name":  "",
+                       "email":  "gian.delacruz@tecsup.edu.pe",
+                       "is_staff":  true,
+                       "is_active":  true,
+                       "date_joined":  "2026-04-25T05:56:33.779Z",
+                       "groups":  [
+
+                                  ],
+                       "user_permissions":  [
+
+                                            ]
+                   }
+    },
+    {
+        "model":  "auth.user",
+        "pk":  2,
+        "fields":  {
+                       "password":  "pbkdf2_sha256$870000$ZI4ASJGWYy0ueHwGYktggR$MIZPV03F4WCgs+NY7LSQW8DCJaGkrIW3ymkLvTJ67R0=",
+                       "last_login":  "2026-05-01T04:39:34.478Z",
+                       "is_superuser":  true,
+                       "username":  "admin",
+                       "first_name":  "",
+                       "last_name":  "",
+                       "email":  "gian.delacruz@tecsup.edu.pe",
+                       "is_staff":  true,
+                       "is_active":  true,
+                       "date_joined":  "2026-04-30T15:43:56.164Z",
+                       "groups":  [
+
+                                  ],
+                       "user_permissions":  [
+
+                                            ]
+                   }
+    },
+    {
+        "model":  "usuarios.rol",
+        "pk":  1,
+        "fields":  {
+                       "nombre":  "Xiomara",
+                       "descripcion":  ""
+                   }
+    },
+    {
+        "model":  "usuarios.usuario",
+        "pk":  1,
+        "fields":  {
+                       "firebase_uid":  "0999",
+                       "nombres":  "Gian",
+                       "apellidos":  "Bernardo",
+                       "email":  "loeventanas@gmail.com",
+                       "telefono":  "900548662",
+                       "rol":  1,
+                       "estado":  true,
+                       "created_at":  "2026-04-29T02:26:49.361Z"
+                   }
+    },
+    {
+        "model":  "catalogo.categoria",
+        "pk":  11,
+        "fields":  {
+                       "nombre":  "lapices",
+                       "descripcion":  "Lapices, boligrafos, plumas y marcadores",
+                       "activo":  true
+                   }
+    },
+    {
+        "model":  "catalogo.categoria",
+        "pk":  12,
+        "fields":  {
+                       "nombre":  "cuadernos",
+                       "descripcion":  "Libros, cuadernos, blocks y agendas",
+                       "activo":  true
+                   }
+    },
+    {
+        "model":  "catalogo.categoria",
+        "pk":  13,
+        "fields":  {
+                       "nombre":  "arte",
+                       "descripcion":  "Materiales de arte, pintura y dibujo",
+                       "activo":  true
+                   }
+    },
+    {
+        "model":  "catalogo.categoria",
+        "pk":  14,
+        "fields":  {
+                       "nombre":  "geometria",
+                       "descripcion":  "Reglas, escuadras, compases y transportadores",
+                       "activo":  true
+                   }
+    },
+    {
+        "model":  "catalogo.categoria",
+        "pk":  15,
+        "fields":  {
+                       "nombre":  "manualidades",
+                       "descripcion":  "Materiales para manualidades y proyectos",
+                       "activo":  true
+                   }
+    },
+    {
+        "model":  "catalogo.categoria",
+        "pk":  16,
+        "fields":  {
+                       "nombre":  "mochilas",
+                       "descripcion":  "Mochilas, loncheras y estuches",
+                       "activo":  true
+                   }
+    },
+    {
+        "model":  "catalogo.categoria",
+        "pk":  17,
+        "fields":  {
+                       "nombre":  "calculadoras",
+                       "descripcion":  "Calculadoras cientificas y basicas",
+                       "activo":  true
+                   }
+    },
+    {
+        "model":  "catalogo.categoria",
+        "pk":  18,
+        "fields":  {
+                       "nombre":  "papeleria",
+                       "descripcion":  "Papeleria fina y articulos de oficina",
+                       "activo":  true
+                   }
+    },
+    {
+        "model":  "catalogo.marca",
+        "pk":  26,
+        "fields":  {
+                       "nombre":  "Faber Castell",
+                       "activo":  true
+                   }
+    },
+    {
+        "model":  "catalogo.marca",
+        "pk":  27,
+        "fields":  {
+                       "nombre":  "Stanford",
+                       "activo":  true
+                   }
+    },
+    {
+        "model":  "catalogo.marca",
+        "pk":  28,
+        "fields":  {
+                       "nombre":  "Artesco",
+                       "activo":  true
+                   }
+    },
+    {
+        "model":  "catalogo.marca",
+        "pk":  29,
+        "fields":  {
+                       "nombre":  "Pilot",
+                       "activo":  true
+                   }
+    },
+    {
+        "model":  "catalogo.marca",
+        "pk":  30,
+        "fields":  {
+                       "nombre":  "Layconsa",
+                       "activo":  true
+                   }
+    },
+    {
+        "model":  "catalogo.marca",
+        "pk":  31,
+        "fields":  {
+                       "nombre":  "Norma",
+                       "activo":  true
+                   }
+    },
+    {
+        "model":  "catalogo.marca",
+        "pk":  32,
+        "fields":  {
+                       "nombre":  "Vinifan",
+                       "activo":  true
+                   }
+    },
+    {
+        "model":  "catalogo.marca",
+        "pk":  33,
+        "fields":  {
+                       "nombre":  "Totto",
+                       "activo":  true
+                   }
+    },
+    {
+        "model":  "catalogo.marca",
+        "pk":  34,
+        "fields":  {
+                       "nombre":  "Stabilo",
+                       "activo":  true
+                   }
+    },
+    {
+        "model":  "catalogo.marca",
+        "pk":  35,
+        "fields":  {
+                       "nombre":  "Staedtler",
+                       "activo":  true
+                   }
+    },
+    {
+        "model":  "catalogo.marca",
+        "pk":  36,
+        "fields":  {
+                       "nombre":  "Maped",
+                       "activo":  true
+                   }
+    },
+    {
+        "model":  "catalogo.marca",
+        "pk":  37,
+        "fields":  {
+                       "nombre":  "Pelikan",
+                       "activo":  true
+                   }
+    },
+    {
+        "model":  "catalogo.marca",
+        "pk":  38,
+        "fields":  {
+                       "nombre":  "Crayola",
+                       "activo":  true
+                   }
+    },
+    {
+        "model":  "catalogo.marca",
+        "pk":  39,
+        "fields":  {
+                       "nombre":  "Pentel",
+                       "activo":  true
+                   }
+    },
+    {
+        "model":  "catalogo.marca",
+        "pk":  40,
+        "fields":  {
+                       "nombre":  "Bic",
+                       "activo":  true
+                   }
+    },
+    {
+        "model":  "catalogo.marca",
+        "pk":  41,
+        "fields":  {
+                       "nombre":  "Casio",
+                       "activo":  true
+                   }
+    },
+    {
+        "model":  "catalogo.marca",
+        "pk":  42,
+        "fields":  {
+                       "nombre":  "M\u0026G",
+                       "activo":  true
+                   }
+    },
+    {
+        "model":  "catalogo.marca",
+        "pk":  43,
+        "fields":  {
+                       "nombre":  "Deli",
+                       "activo":  true
+                   }
+    },
+    {
+        "model":  "catalogo.marca",
+        "pk":  44,
+        "fields":  {
+                       "nombre":  "Faster",
+                       "activo":  true
+                   }
+    },
+    {
+        "model":  "catalogo.marca",
+        "pk":  45,
+        "fields":  {
+                       "nombre":  "Dong-A",
+                       "activo":  true
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  41,
+        "fields":  {
+                       "categoria":  11,
+                       "marca":  29,
+                       "nombre":  "Lapicero Pilot G-2 0.7mm",
+                       "descripcion":  "Lapicero gel retractil punta 0.7mm, tinta suave",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "3.50",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  50,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  42,
+        "fields":  {
+                       "categoria":  11,
+                       "marca":  26,
+                       "nombre":  "Set Plumones Faber 12 Colores",
+                       "descripcion":  "Plumones de colores punta fina, lavables",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "12.50",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  30,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  43,
+        "fields":  {
+                       "categoria":  11,
+                       "marca":  26,
+                       "nombre":  "Lapices de Grafito HB x12",
+                       "descripcion":  "Caja de 12 lapices hexagonales HB",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "8.00",
+                       "activo":  true,
+                       "permite_mayor":  true,
+                       "stock_minimo":  40,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  44,
+        "fields":  {
+                       "categoria":  11,
+                       "marca":  28,
+                       "nombre":  "Marcadores Permanentes x4",
+                       "descripcion":  "Set de 4 marcadores permanentes colores basicos",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "9.50",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  25,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  45,
+        "fields":  {
+                       "categoria":  11,
+                       "marca":  27,
+                       "nombre":  "Boligrafo Stanford Azul x10",
+                       "descripcion":  "Pack de 10 boligrafos azul tinta aceite",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "5.00",
+                       "activo":  true,
+                       "permite_mayor":  true,
+                       "stock_minimo":  60,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  46,
+        "fields":  {
+                       "categoria":  11,
+                       "marca":  40,
+                       "nombre":  "Lapicero Bic Cristal Azul",
+                       "descripcion":  "Lapicero clasico punta 1.0mm tinta azul",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "1.00",
+                       "activo":  true,
+                       "permite_mayor":  true,
+                       "stock_minimo":  100,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  47,
+        "fields":  {
+                       "categoria":  11,
+                       "marca":  39,
+                       "nombre":  "Lapicero Pentel EnerGel",
+                       "descripcion":  "Lapicero gel punta 0.5mm tinta negra",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "4.50",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  40,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  48,
+        "fields":  {
+                       "categoria":  11,
+                       "marca":  34,
+                       "nombre":  "Resaltadores Stabilo x4",
+                       "descripcion":  "Set de 4 resaltadores fluorescentes colores surtidos",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "8.50",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  35,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  49,
+        "fields":  {
+                       "categoria":  11,
+                       "marca":  35,
+                       "nombre":  "Lapiz Staedtler 2B",
+                       "descripcion":  "Lapiz profesional 2B para dibujo y bocetos",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "2.00",
+                       "activo":  true,
+                       "permite_mayor":  true,
+                       "stock_minimo":  80,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  50,
+        "fields":  {
+                       "categoria":  11,
+                       "marca":  29,
+                       "nombre":  "Marcador Pizarra Pilot x4",
+                       "descripcion":  "Set 4 marcadores para pizarra acrilica borrable",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "11.00",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  30,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  51,
+        "fields":  {
+                       "categoria":  12,
+                       "marca":  27,
+                       "nombre":  "Cuaderno Espiral A4 100 Hojas",
+                       "descripcion":  "Cuaderno espiral cuadriculado tamano A4",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "8.50",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  50,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  52,
+        "fields":  {
+                       "categoria":  12,
+                       "marca":  31,
+                       "nombre":  "Cuaderno Anillado A5 80 Hojas",
+                       "descripcion":  "Cuaderno anillado rayado tamano A5",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "6.00",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  60,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  53,
+        "fields":  {
+                       "categoria":  12,
+                       "marca":  30,
+                       "nombre":  "Block Carta 50 Hojas",
+                       "descripcion":  "Block de hojas bond tamano carta",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "4.50",
+                       "activo":  true,
+                       "permite_mayor":  true,
+                       "stock_minimo":  80,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  54,
+        "fields":  {
+                       "categoria":  12,
+                       "marca":  31,
+                       "nombre":  "Agenda 2026 Tapa Dura",
+                       "descripcion":  "Agenda anual con calendario y notas",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "25.00",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  20,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  55,
+        "fields":  {
+                       "categoria":  12,
+                       "marca":  27,
+                       "nombre":  "Cuaderno Triple Raya 50 Hojas",
+                       "descripcion":  "Cuaderno triple raya para inicial",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "5.50",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  70,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  56,
+        "fields":  {
+                       "categoria":  12,
+                       "marca":  31,
+                       "nombre":  "Cuaderno Tapa Dura A4 200 Hojas",
+                       "descripcion":  "Cuaderno tapa dura 200 hojas cuadriculado",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "15.00",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  30,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  57,
+        "fields":  {
+                       "categoria":  12,
+                       "marca":  30,
+                       "nombre":  "Block Boceto A4 50 Hojas",
+                       "descripcion":  "Block para bocetos y dibujo artistico",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "9.00",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  25,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  58,
+        "fields":  {
+                       "categoria":  13,
+                       "marca":  26,
+                       "nombre":  "Colores Faber Castell x36",
+                       "descripcion":  "Caja de colores profesionales 36 unidades",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "32.90",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  25,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  59,
+        "fields":  {
+                       "categoria":  13,
+                       "marca":  28,
+                       "nombre":  "Temperas x12 Colores",
+                       "descripcion":  "Set de temperas lavables 12 frascos",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "18.00",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  30,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  60,
+        "fields":  {
+                       "categoria":  13,
+                       "marca":  26,
+                       "nombre":  "Acuarelas Faber x24",
+                       "descripcion":  "Set de acuarelas 24 colores con pincel",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "28.50",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  20,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  61,
+        "fields":  {
+                       "categoria":  13,
+                       "marca":  28,
+                       "nombre":  "Pinceles para Arte x6",
+                       "descripcion":  "Set de 6 pinceles tamanos variados",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "15.50",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  25,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  62,
+        "fields":  {
+                       "categoria":  13,
+                       "marca":  28,
+                       "nombre":  "Plastilina x12 Colores",
+                       "descripcion":  "Set de plastilina no toxica 12 barritas",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "10.00",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  40,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  63,
+        "fields":  {
+                       "categoria":  13,
+                       "marca":  38,
+                       "nombre":  "Colores Crayola x24",
+                       "descripcion":  "Crayones de cera 24 colores lavables",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "14.00",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  35,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  64,
+        "fields":  {
+                       "categoria":  13,
+                       "marca":  37,
+                       "nombre":  "Oleo Pelikan x12",
+                       "descripcion":  "Set de oleos artisticos 12 colores 12ml",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "35.00",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  15,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  65,
+        "fields":  {
+                       "categoria":  14,
+                       "marca":  28,
+                       "nombre":  "Juego Geometrico Completo",
+                       "descripcion":  "Regla 30cm, escuadras y transportador",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "7.50",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  45,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  66,
+        "fields":  {
+                       "categoria":  14,
+                       "marca":  26,
+                       "nombre":  "Compas Metalico Profesional",
+                       "descripcion":  "Compas con mina y adaptador para lapiz",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "12.00",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  30,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  67,
+        "fields":  {
+                       "categoria":  14,
+                       "marca":  28,
+                       "nombre":  "Regla 30cm Transparente",
+                       "descripcion":  "Regla flexible transparente bordes biselados",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "3.50",
+                       "activo":  true,
+                       "permite_mayor":  true,
+                       "stock_minimo":  80,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  68,
+        "fields":  {
+                       "categoria":  14,
+                       "marca":  36,
+                       "nombre":  "Escuadra 45 Maped",
+                       "descripcion":  "Escuadra 45 grados transparente 25cm",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "4.00",
+                       "activo":  true,
+                       "permite_mayor":  true,
+                       "stock_minimo":  60,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  69,
+        "fields":  {
+                       "categoria":  14,
+                       "marca":  28,
+                       "nombre":  "Transportador 180 Grados",
+                       "descripcion":  "Transportador semicircular transparente",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "2.50",
+                       "activo":  true,
+                       "permite_mayor":  true,
+                       "stock_minimo":  70,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  70,
+        "fields":  {
+                       "categoria":  15,
+                       "marca":  36,
+                       "nombre":  "Tijeras Escolares Punta Roma",
+                       "descripcion":  "Tijeras de seguridad 13cm para ninos",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "5.50",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  50,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  71,
+        "fields":  {
+                       "categoria":  15,
+                       "marca":  27,
+                       "nombre":  "Goma en Barra 21g",
+                       "descripcion":  "Pegamento en barra no toxico",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "3.00",
+                       "activo":  true,
+                       "permite_mayor":  true,
+                       "stock_minimo":  100,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  72,
+        "fields":  {
+                       "categoria":  15,
+                       "marca":  28,
+                       "nombre":  "Silicona Liquida 120ml",
+                       "descripcion":  "Pegamento liquido transparente multiusos",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "6.50",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  60,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  73,
+        "fields":  {
+                       "categoria":  15,
+                       "marca":  28,
+                       "nombre":  "Cartulinas de Colores x10",
+                       "descripcion":  "Pack de 10 cartulinas A4 surtidas",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "8.00",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  45,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  74,
+        "fields":  {
+                       "categoria":  15,
+                       "marca":  28,
+                       "nombre":  "Foamy Colores x10",
+                       "descripcion":  "Pack de 10 laminas foamy surtidas A4",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "9.50",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  40,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  75,
+        "fields":  {
+                       "categoria":  15,
+                       "marca":  28,
+                       "nombre":  "Cinta Masking Tape x3",
+                       "descripcion":  "Pack 3 cintas masking tape 18mm x 25m",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "7.00",
+                       "activo":  true,
+                       "permite_mayor":  true,
+                       "stock_minimo":  50,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  76,
+        "fields":  {
+                       "categoria":  16,
+                       "marca":  33,
+                       "nombre":  "Mochila Escolar Totto",
+                       "descripcion":  "Mochila ergonomica con multiples compartimentos",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "89.90",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  15,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  77,
+        "fields":  {
+                       "categoria":  16,
+                       "marca":  32,
+                       "nombre":  "Mochila Basica Vinifan",
+                       "descripcion":  "Mochila 2 compartimentos ideal primaria",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "45.00",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  25,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  78,
+        "fields":  {
+                       "categoria":  16,
+                       "marca":  28,
+                       "nombre":  "Estuche 3 Compartimentos",
+                       "descripcion":  "Estuche con cierre y separadores",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "12.50",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  35,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  79,
+        "fields":  {
+                       "categoria":  16,
+                       "marca":  32,
+                       "nombre":  "Lonchera Termica",
+                       "descripcion":  "Lonchera aislante con correa ajustable",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "28.00",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  20,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  80,
+        "fields":  {
+                       "categoria":  16,
+                       "marca":  33,
+                       "nombre":  "Mochila Totto Grande 30L",
+                       "descripcion":  "Mochila grande 30 litros viaje y colegio",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "119.90",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  10,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  81,
+        "fields":  {
+                       "categoria":  17,
+                       "marca":  41,
+                       "nombre":  "Calculadora Cientifica Casio fx-82",
+                       "descripcion":  "Calculadora cientifica 252 funciones",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "65.00",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  15,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  82,
+        "fields":  {
+                       "categoria":  17,
+                       "marca":  28,
+                       "nombre":  "Calculadora Basica 12 Digitos",
+                       "descripcion":  "Calculadora de escritorio solar y bateria",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "18.50",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  30,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  83,
+        "fields":  {
+                       "categoria":  17,
+                       "marca":  41,
+                       "nombre":  "Calculadora Casio fx-350",
+                       "descripcion":  "Calculadora cientifica 252 funciones avanzada",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "85.00",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  10,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  84,
+        "fields":  {
+                       "categoria":  18,
+                       "marca":  28,
+                       "nombre":  "Archivador A4 Palanca",
+                       "descripcion":  "Archivador de palanca lomo ancho",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "8.50",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  40,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  85,
+        "fields":  {
+                       "categoria":  18,
+                       "marca":  28,
+                       "nombre":  "Perforador 2 Huecos",
+                       "descripcion":  "Perforador metalico capacidad 25 hojas",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "15.00",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  25,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  86,
+        "fields":  {
+                       "categoria":  18,
+                       "marca":  36,
+                       "nombre":  "Grapadora Metalica",
+                       "descripcion":  "Grapadora de escritorio capacidad 20 hojas",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "18.00",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  20,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  87,
+        "fields":  {
+                       "categoria":  18,
+                       "marca":  28,
+                       "nombre":  "Post-it 3x3 Colores x4",
+                       "descripcion":  "Pack 4 blocks notas adhesivas surtidas",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "12.00",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  35,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  88,
+        "fields":  {
+                       "categoria":  18,
+                       "marca":  44,
+                       "nombre":  "Clips Metalicos x100",
+                       "descripcion":  "Caja 100 clips metalicos N.1",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "3.50",
+                       "activo":  true,
+                       "permite_mayor":  true,
+                       "stock_minimo":  100,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  89,
+        "fields":  {
+                       "categoria":  18,
+                       "marca":  28,
+                       "nombre":  "Ligas Elasticas x100",
+                       "descripcion":  "Bolsa 100 ligas elasticas tamanos variados",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "4.00",
+                       "activo":  true,
+                       "permite_mayor":  true,
+                       "stock_minimo":  80,
+                       "creado_en":  "2026-04-25T06:08:48.791Z"
+                   }
+    },
+    {
+        "model":  "catalogo.producto",
+        "pk":  90,
+        "fields":  {
+                       "categoria":  12,
+                       "marca":  28,
+                       "nombre":  "TECSUP A4",
+                       "descripcion":  "00",
+                       "tipo_publicacion":  "producto",
+                       "precio":  "3.99",
+                       "activo":  true,
+                       "permite_mayor":  false,
+                       "stock_minimo":  0,
+                       "creado_en":  "2026-04-29T16:33:16.758Z"
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  1,
+        "fields":  {
+                       "producto":  55,
+                       "imagen":  "productos/C-college1.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  2,
+        "fields":  {
+                       "producto":  44,
+                       "imagen":  "productos/Marcadores_Permanentes_x4.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  3,
+        "fields":  {
+                       "producto":  60,
+                       "imagen":  "productos/A-faber24.png",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  4,
+        "fields":  {
+                       "producto":  54,
+                       "imagen":  "productos/Agenda25.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  5,
+        "fields":  {
+                       "producto":  84,
+                       "imagen":  "productos/archivador.png",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  6,
+        "fields":  {
+                       "producto":  57,
+                       "imagen":  "productos/boceto-black.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  7,
+        "fields":  {
+                       "producto":  53,
+                       "imagen":  "productos/block_carta.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  8,
+        "fields":  {
+                       "producto":  45,
+                       "imagen":  "productos/stanford.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  9,
+        "fields":  {
+                       "producto":  82,
+                       "imagen":  "productos/calcualdora__12.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  10,
+        "fields":  {
+                       "producto":  83,
+                       "imagen":  "productos/calculadora.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  11,
+        "fields":  {
+                       "producto":  81,
+                       "imagen":  "productos/calcualdora-fx82.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  12,
+        "fields":  {
+                       "producto":  73,
+                       "imagen":  "productos/cartulinasx10.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  13,
+        "fields":  {
+                       "producto":  75,
+                       "imagen":  "productos/typex3.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  14,
+        "fields":  {
+                       "producto":  88,
+                       "imagen":  "productos/clipsx100.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  15,
+        "fields":  {
+                       "producto":  63,
+                       "imagen":  "productos/crayolas.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  16,
+        "fields":  {
+                       "producto":  58,
+                       "imagen":  "productos/x36.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  17,
+        "fields":  {
+                       "producto":  66,
+                       "imagen":  "productos/compas.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  18,
+        "fields":  {
+                       "producto":  52,
+                       "imagen":  "productos/anillado.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  19,
+        "fields":  {
+                       "producto":  51,
+                       "imagen":  "productos/CUADERNO-N-ANILLA.-A4-X-100H.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  20,
+        "fields":  {
+                       "producto":  56,
+                       "imagen":  "productos/tapa-dura.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  21,
+        "fields":  {
+                       "producto":  68,
+                       "imagen":  "productos/escuadras.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  22,
+        "fields":  {
+                       "producto":  78,
+                       "imagen":  "productos/stuche-x3.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  23,
+        "fields":  {
+                       "producto":  74,
+                       "imagen":  "productos/foamy.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  24,
+        "fields":  {
+                       "producto":  71,
+                       "imagen":  "productos/Goma-en-Barra-21g.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  25,
+        "fields":  {
+                       "producto":  86,
+                       "imagen":  "productos/Grapadora-Metalica.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  26,
+        "fields":  {
+                       "producto":  65,
+                       "imagen":  "productos/Juego_Geometrico_Completo.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  27,
+        "fields":  {
+                       "producto":  46,
+                       "imagen":  "productos/Lapicero_Bic_Cristal_Azul.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  28,
+        "fields":  {
+                       "producto":  47,
+                       "imagen":  "productos/Lapicero_Pentel_EnerGel.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  29,
+        "fields":  {
+                       "producto":  41,
+                       "imagen":  "productos/Lapicero_Pilot_G-2_0.7mm.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  30,
+        "fields":  {
+                       "producto":  43,
+                       "imagen":  "productos/Lapices_de_Grafito_HB_x12.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  31,
+        "fields":  {
+                       "producto":  49,
+                       "imagen":  "productos/Lapiz_Staedtler_2B.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  32,
+        "fields":  {
+                       "producto":  89,
+                       "imagen":  "productos/Ligas_Elasticas_x100.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  33,
+        "fields":  {
+                       "producto":  79,
+                       "imagen":  "productos/Lonchera_Termica.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  34,
+        "fields":  {
+                       "producto":  50,
+                       "imagen":  "productos/Marcador_Pizarra_Pilot_x4.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  35,
+        "fields":  {
+                       "producto":  77,
+                       "imagen":  "productos/Mochila_Basica_Vinifan.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  36,
+        "fields":  {
+                       "producto":  76,
+                       "imagen":  "productos/Mochila_Escolar_Totto.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  37,
+        "fields":  {
+                       "producto":  80,
+                       "imagen":  "productos/Mochila_Totto_Grande_30L.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  38,
+        "fields":  {
+                       "producto":  64,
+                       "imagen":  "productos/Oleo_Pelikan_x12.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  39,
+        "fields":  {
+                       "producto":  85,
+                       "imagen":  "productos/Perforador_2_Huecos.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  40,
+        "fields":  {
+                       "producto":  61,
+                       "imagen":  "productos/Pinceles_para_Arte_x6.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  41,
+        "fields":  {
+                       "producto":  62,
+                       "imagen":  "productos/Plastilina_x12_Colores.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  42,
+        "fields":  {
+                       "producto":  87,
+                       "imagen":  "productos/Post-it_3x3_Colores_x4.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  43,
+        "fields":  {
+                       "producto":  67,
+                       "imagen":  "productos/Regla_30cm_Transparente.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  44,
+        "fields":  {
+                       "producto":  48,
+                       "imagen":  "productos/Resaltadores_Stabilo_x4.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  45,
+        "fields":  {
+                       "producto":  42,
+                       "imagen":  "productos/Set_Plumones_Faber_12_Colores.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  46,
+        "fields":  {
+                       "producto":  72,
+                       "imagen":  "productos/Silicona_Liquida_120ml.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  47,
+        "fields":  {
+                       "producto":  59,
+                       "imagen":  "productos/Temperas_x12_Colores.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  48,
+        "fields":  {
+                       "producto":  70,
+                       "imagen":  "productos/Tijeras_Escolares_Punta_Roma.png",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  49,
+        "fields":  {
+                       "producto":  69,
+                       "imagen":  "productos/Transportador_180_Grados.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    },
+    {
+        "model":  "catalogo.imagenproducto",
+        "pk":  50,
+        "fields":  {
+                       "producto":  90,
+                       "imagen":  "productos/CUADERNO-N-ANILLA_3hnT0h8.-A4-X-100H.jpg",
+                       "orden":  0,
+                       "es_principal":  false
+                   }
+    }
+]

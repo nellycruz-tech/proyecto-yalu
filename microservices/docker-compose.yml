@@ -1,0 +1,81 @@
+version: "3.8"
+
+networks:
+  yalu-network:
+    external: true
+
+services:
+
+  api-gateway:
+    build: ./api-gateway
+    container_name: yalu-api-gateway
+    ports:
+      - "8080:8080"
+    environment:
+      - CHATBOT_URL=http://ms-chatbot-soporte:8081
+      - ORDER_TRACKING_URL=http://ms-order-tracking:8082
+      - NOTIFICATIONS_URL=http://ms-notifications:8083
+      - INVENTORY_URL=http://ms-inventory:8084
+    depends_on:
+      - ms-chatbot-soporte
+      - ms-order-tracking
+      - ms-notifications
+      - ms-inventory
+    networks:
+      - yalu-network
+
+  ms-chatbot-soporte:
+    build: ./ms-chatbot-soporte
+    container_name: yalu-ms-chatbot
+    ports:
+      - "8081:8081"
+    environment:
+      - DB_HOST=yalu-db
+      - DB_PORT=5432
+      - DB_NAME=yalu_db
+      - DB_USER=yalu_user
+      - DB_PASSWORD=yalu_pass_2026
+    networks:
+      - yalu-network
+
+  ms-order-tracking:
+    build: ./ms-order-tracking
+    container_name: yalu-ms-order-tracking
+    ports:
+      - "8082:8082"
+    environment:
+      - DB_HOST=yalu-db
+      - DB_PORT=5432
+      - DB_NAME=yalu_db
+      - DB_USER=yalu_user
+      - DB_PASSWORD=yalu_pass_2026
+    networks:
+      - yalu-network
+
+  ms-notifications:
+    build: ./ms-notifications
+    container_name: yalu-ms-notifications
+    ports:
+      - "8083:8083"
+    environment:
+      - DB_HOST=yalu-db
+      - DB_PORT=5432
+      - DB_NAME=yalu_db
+      - DB_USER=yalu_user
+      - DB_PASSWORD=yalu_pass_2026
+    networks:
+      - yalu-network
+
+  ms-inventory:
+    build: ./ms-inventory
+    container_name: yalu-ms-inventory
+    ports:
+      - "8084:8084"
+    environment:
+      - DB_HOST=yalu-db
+      - DB_PORT=5432
+      - DB_NAME=yalu_db
+      - DB_USER=yalu_user
+      - DB_PASSWORD=yalu_pass_2026
+    networks:
+      - yalu-network

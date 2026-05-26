@@ -1,0 +1,71 @@
+﻿version: '3.8'
+
+services:
+  db:
+    image: postgres:15-alpine
+    container_name: yalu-db
+    environment:
+      POSTGRES_DB: yalu_db
+      POSTGRES_USER: yalu_user
+      POSTGRES_PASSWORD: yalu_pass_2026
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - yalu-network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U yalu_user -d yalu_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: ./yalu-backend
+    container_name: yalu-backend
+    env_file:
+      - ./yalu-backend/.env
+    environment:
+      - DB_HOST=db
+      - DB_NAME=yalu_db
+      - DB_USER=yalu_user
+      - DB_PASSWORD=yalu_pass_2026
+      - DB_PORT=5432
+    ports:
+      - "8000:8000"
+    command: >
+      sh -c "
+        until pg_isready -h db -U yalu_user; do sleep 1; done &&
+        python manage.py migrate &&
+        python manage.py run_huey &
+        python manage.py runserver 0.0.0.0:8000
+      "
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - yalu-network
+    volumes:
+      - ./yalu-backend/media:/app/media
+      - ./yalu-backend/firebase_credentials.json:/app/firebase_credentials.json:ro
+
+  nginx:
+    image: nginx:alpine
+    container_name: yalu-nginx
+    ports:
+      - "8443:443"
+      - "8080:80"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./nginx/certs:/etc/nginx/certs:ro
+    depends_on:
+      - backend
+    networks:
+      - yalu-network
+
+networks:
+  yalu-network:
+
+volumes:
+  postgres_data:

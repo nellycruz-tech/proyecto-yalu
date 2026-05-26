@@ -1,0 +1,248 @@
+/* Contenedor principal */
+.container {
+  position: relative;
+  width: 900px;
+  height: 580px;
+  background: #fff;
+  border-radius: 40px;
+  box-shadow: 0 15px 50px rgba(0,0,0,0.08);
+  overflow: hidden;
+  display: flex;
+  transition: all 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* Panel izquierdo */
+.leftPanel {
+  position: relative;
+  flex: 1;
+  height: 100%;
+  background: linear-gradient(135deg, #74b9ff, #4d79ff);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  color: #fff;
+}
+.shape {
+  position: absolute;
+  border-radius: 50%;
+  z-index: 0;
+}
+.s1 { width: 350px; height: 350px; background: rgba(255,255,255,0.1); bottom: -80px; left: -80px; }
+.s2 { width: 120px; height: 120px; background: #ffb8c6; top: 20%; left: 25%; }
+.s3 { width: 160px; height: 160px; background: #ffeaa7; bottom: 20%; right: -40px; }
+
+.logoHeader {
+  position: absolute;
+  top: 30px;
+  left: 30px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  z-index: 10;
+  font-size: 18px;
+}
+.doctorImg {
+  position: relative;
+  z-index: 5;
+  width: 80%;
+  clip-path: circle(50% at 50% 50%);
+  object-fit: cover;
+}
+.footerCopy {
+  position: absolute;
+  bottom: 25px;
+  font-size: 12px;
+  opacity: 0.8;
+  z-index: 10;
+}
+
+/* Panel derecho */
+.rightPanel {
+  flex: 1;
+  height: 100%;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  position: relative;
+}
+.formCard {
+  width: 100%;
+  max-width: 340px;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 10px;
+}
+.tab {
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #bbb;
+  transition: 0.3s;
+}
+.tab.active {
+  color: #4d79ff;
+  border-bottom: 3px solid #4d79ff;
+}
+
+/* Botones */
+.loginMethods {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+.btnMethod,
+.btnGoogle {
+  width: 100%;
+  padding: 12px;
+  border-radius: 30px;
+  border: 1px solid #e0e0e0;
+  background: #fff;
+  cursor: pointer;
+  font-weight: 500;
+  color: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: 0.3s;
+  font-size: 14px;
+}
+.btnMethod:hover,
+.btnGoogle:hover {
+  background: #f8f9fa;
+  border-color: #c0c0c0;
+}
+
+/* Expandible */
+.emailExpandable {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.6s cubic-bezier(0.25, 0.8, 0.25, 1), opacity 0.4s ease;
+  opacity: 0;
+  margin-top: 5px;
+}
+.emailExpandable.open {
+  max-height: 400px;
+  opacity: 1;
+  margin-top: 15px;
+}
+
+/* Inputs */
+.inputGroup {
+  position: relative;
+  margin-bottom: 20px;
+}
+.inputGroup input {
+  width: 100%;
+  padding: 12px 12px 12px 40px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s;
+  background: #fafbfc;
+}
+.inputGroup input:focus {
+  border-color: #4d79ff;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(77, 121, 255, 0.1);
+}
+.inputIcon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #bbb;
+  width: 20px;
+  height: 20px;
+}
+.togglePassword {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #bbb;
+  width: 20px;
+  height: 20px;
+}
+.togglePassword:hover { color: #333; }
+
+.btnPrimary {
+  width: 100%;
+  background: #4d79ff;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+  font-size: 14px;
+}
+.btnPrimary:hover {
+  background: #3b64db;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(77, 121, 255, 0.3);
+}
+.btnPrimary:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.error {
+  color: #e74c3c;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+/* Redes sociales */
+.socialIcons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+  color: #aaa;
+  font-size: 18px;
+}
+.socialIcons i { cursor: pointer; transition: 0.3s; }
+.socialIcons i:hover { color: #4d79ff; }
+.contactInfo {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 15px;
+  font-size: 11px;
+  color: #aaa;
+}
+
+/* Responsive interno: en pantallas muy pequeñas el panel izquierdo se oculta desde el modal/página */
+@media (max-width: 700px) {
+  .container {
+    flex-direction: column;
+    width: 100vw;
+    height: auto;
+    min-height: 100vh;
+    border-radius: 0;
+  }
+  .leftPanel {
+    display: none; /* se oculta en móvil para dar protagonismo al formulario */
+  }
+  .rightPanel {
+    padding: 30px 20px;
+  }
+}

@@ -1,0 +1,45 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      routes:
+        - id: ms-chatbot-soporte
+          uri: ${CHATBOT_URL:http://localhost:8081}
+          predicates:
+            - Path=/api/chatbot/**
+
+        - id: ms-order-tracking
+          uri: ${ORDER_TRACKING_URL:http://localhost:8082}
+          predicates:
+            - Path=/api/orders/**
+
+        - id: ms-notifications
+          uri: ${NOTIFICATIONS_URL:http://localhost:8083}
+          predicates:
+            - Path=/api/notifications/**
+
+        - id: ms-inventory
+          uri: ${INVENTORY_URL:http://localhost:8084}
+          predicates:
+            - Path=/api/inventory/**
+
+      globalcors:
+        cors-configurations:
+          "[/**]":
+            allowedOrigins: "*"
+            allowedMethods: "*"
+            allowedHeaders: "*"
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+logging:
+  level:
+    org.springframework.cloud.gateway: INFO
