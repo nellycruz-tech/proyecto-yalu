@@ -188,7 +188,7 @@
 }
 
 .stockDotGreen {
-  background-color: #22c55e;
+  background-color: #f31d9d;
   animation: pulseStock 2s infinite;
 }
 
@@ -202,7 +202,7 @@
 }
 
 .stockTextGreen {
-  color: #16a34a;
+  color: #1226da;
 }
 
 .stockTextRed {
